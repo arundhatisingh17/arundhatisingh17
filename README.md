@@ -15,11 +15,12 @@ I care about the layers where systems and data meet: distributed execution engin
 ---
 
 <!--START:activity-->
-## Last 3 Commits
+## Last 4 Commits
 
-- [`CSE-258-Recommender-Systems`](https://github.com/arundhatisingh17/CSE-258-Recommender-Systems) — [Add CSE 258 Homework 1: regression and classification on review data](https://github.com/arundhatisingh17/CSE-258-Recommender-Systems/commit/d74d6b2d893e30d3b37708ae6bad00dfaa260be3) · 24 days ago
-- [`UpStockSkill`](https://github.com/arundhatisingh17/UpStockSkill) — [Nightly plan: add phone-alert table to the order sheet](https://github.com/arundhatisingh17/UpStockSkill/commit/431fad9cb2cfc7c9eb7632f7d0f40f3ffcb41cca) · Oct 4, 2026
-- [`UpStockSkill`](https://github.com/arundhatisingh17/UpStockSkill) — [Mean reversion: SMA/EMA/WMA means with agreement check and trend warning](https://github.com/arundhatisingh17/UpStockSkill/commit/fd8810a436206e489179bca38749be0b82748fba) · Oct 4, 2026
+- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Attach the custom domain www.arundhatisingh.com](https://github.com/arundhatisingh17/personal_portfolio/commit/4a6bd674d2456144b008b7b04fd6499c1e026b3a) · 11 hours ago
+- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Publish on the github.io address until the custom domain is released](https://github.com/arundhatisingh17/personal_portfolio/commit/df1e04f70b42e522d07b02787a4593ba253626b2) · 11 hours ago
+- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Portrait: lighter, softer eyes](https://github.com/arundhatisingh17/personal_portfolio/commit/e862aff8a861cd5cf9fa8608ae2008280f4d8c2b) · 10 hours ago
+- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Add a link preview image for LinkedIn and other sites](https://github.com/arundhatisingh17/personal_portfolio/commit/05af01d97f53bddaef52f89a2f76c6a7e321b2f5) · 11 hours ago
 <!--END:activity-->
 
 ---
