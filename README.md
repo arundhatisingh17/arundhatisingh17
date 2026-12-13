@@ -17,13 +17,13 @@ I care about the layers where systems and data meet: distributed execution engin
 <!--START:activity-->
 ## Last 7 Commits
 
-- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Open about_me.txt and projects/ diagonally on load](https://github.com/arundhatisingh17/personal_portfolio/commit/89bf42ebea5592321398c7bd3db385be33db7ee6) · 12 hours ago
-- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Add a link preview image for LinkedIn and other sites](https://github.com/arundhatisingh17/personal_portfolio/commit/aff03417e83da584076547e55f7436adfb15b21f) · 1 day ago
-- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Remove the now_playing window](https://github.com/arundhatisingh17/personal_portfolio/commit/c07a8116956bab4d60131c2b216e66ecdeae57fe) · 1 day ago
-- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Loading-screen cat, larger window buttons on touch screens, pixel pointer](https://github.com/arundhatisingh17/personal_portfolio/commit/6c17faf00c7c6dce741bb675ccf05d3312c3ca6e) · 1 day ago
-- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Attach the custom domain www.arundhatisingh.com](https://github.com/arundhatisingh17/personal_portfolio/commit/4a6bd674d2456144b008b7b04fd6499c1e026b3a) · 1 day ago
-- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Publish on the github.io address until the custom domain is released](https://github.com/arundhatisingh17/personal_portfolio/commit/df1e04f70b42e522d07b02787a4593ba253626b2) · 1 day ago
-- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Portrait: lighter, softer eyes](https://github.com/arundhatisingh17/personal_portfolio/commit/e862aff8a861cd5cf9fa8608ae2008280f4d8c2b) · 1 day ago
+- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Fix windows that could not be closed on iPhones](https://github.com/arundhatisingh17/personal_portfolio/commit/0b528199a6802824a3cbce6ec2f6c4e2abf39f0d) · 2 days ago
+- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Phones: narrower, shorter windows that scroll inside](https://github.com/arundhatisingh17/personal_portfolio/commit/9d6372f81dd3aeeb616e66f69137136bbfa64abe) · 18 hours ago
+- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Add GitHub and LinkedIn links to the taskbar](https://github.com/arundhatisingh17/personal_portfolio/commit/a460419a57026e07ec4939e48739f715dd6aea03) · 18 hours ago
+- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Search engines: readable page text, profile data, one main heading](https://github.com/arundhatisingh17/personal_portfolio/commit/fb85733f0577626d411a55e8ab942800ca8dad2b) · 16 hours ago
+- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Open about_me.txt on first load on phones](https://github.com/arundhatisingh17/personal_portfolio/commit/4f5016a955f0ec2377b2d8767dff6622ca9a3084) · 19 hours ago
+- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Phones: smaller windows that can be dragged by touch](https://github.com/arundhatisingh17/personal_portfolio/commit/6abdaa09e0841913dc0234d7a4b6ff834365e711) · 18 hours ago
+- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Search engines: readable page text, profile data, one main heading](https://github.com/arundhatisingh17/personal_portfolio/commit/05f5f209b3ae55e24417d9fe915a3fe27640ef32) · 16 hours ago
 <!--END:activity-->
 
 ---
