@@ -17,13 +17,13 @@ I care about the layers where systems and data meet: distributed execution engin
 <!--START:activity-->
 ## Last 7 Commits
 
+- [`Expert-Aware-Distributed-KV-Cache-Allocation-for-Fault-Tolerant-Mixture-of-Experts-Inference`](https://github.com/arundhatisingh17/Expert-Aware-Distributed-KV-Cache-Allocation-for-Fault-Tolerant-Mixture-of-Experts-Inference) — [Consolidate Raft store at repository root and document the expert-aware inference design](https://github.com/arundhatisingh17/Expert-Aware-Distributed-KV-Cache-Allocation-for-Fault-Tolerant-Mixture-of-Experts-Inference/commit/af46b1f80483a091d86dc0fe07d78e1bd39165f7) · 1 day ago
+- [`Expert-Aware-Distributed-KV-Cache-Allocation-for-Fault-Tolerant-Mixture-of-Experts-Inference`](https://github.com/arundhatisingh17/Expert-Aware-Distributed-KV-Cache-Allocation-for-Fault-Tolerant-Mixture-of-Experts-Inference) — [Build offline SQLite gateway and three-node Raft store with Docker monitoring, failure...](https://github.com/arundhatisingh17/Expert-Aware-Distributed-KV-Cache-Allocation-for-Fault-Tolerant-Mixture-of-Experts-Inference/commit/72a363cbc0fa1c953d9c4c950ffc7f540546c33c) · 1 day ago
+- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Portrait: lighter, softer eyes](https://github.com/arundhatisingh17/personal_portfolio/commit/5505a53d2f6ac44b37d57bf091352311edf1f275) · 2 days ago
+- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Remove the now_playing window](https://github.com/arundhatisingh17/personal_portfolio/commit/a71b46551280b43ec920872f2cab5f8e6a1ad6a0) · 2 days ago
+- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Phones: smaller windows that can be dragged by touch](https://github.com/arundhatisingh17/personal_portfolio/commit/16fb3f29e80727d8b805e314d3be7952ccdb2c81) · 1 day ago
 - [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Fix windows that could not be closed on iPhones](https://github.com/arundhatisingh17/personal_portfolio/commit/0b528199a6802824a3cbce6ec2f6c4e2abf39f0d) · 2 days ago
-- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Phones: narrower, shorter windows that scroll inside](https://github.com/arundhatisingh17/personal_portfolio/commit/9d6372f81dd3aeeb616e66f69137136bbfa64abe) · 18 hours ago
-- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Add GitHub and LinkedIn links to the taskbar](https://github.com/arundhatisingh17/personal_portfolio/commit/a460419a57026e07ec4939e48739f715dd6aea03) · 18 hours ago
-- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Search engines: readable page text, profile data, one main heading](https://github.com/arundhatisingh17/personal_portfolio/commit/fb85733f0577626d411a55e8ab942800ca8dad2b) · 16 hours ago
-- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Open about_me.txt on first load on phones](https://github.com/arundhatisingh17/personal_portfolio/commit/4f5016a955f0ec2377b2d8767dff6622ca9a3084) · 19 hours ago
-- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Phones: smaller windows that can be dragged by touch](https://github.com/arundhatisingh17/personal_portfolio/commit/6abdaa09e0841913dc0234d7a4b6ff834365e711) · 18 hours ago
-- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Search engines: readable page text, profile data, one main heading](https://github.com/arundhatisingh17/personal_portfolio/commit/05f5f209b3ae55e24417d9fe915a3fe27640ef32) · 16 hours ago
+- [`personal_portfolio`](https://github.com/arundhatisingh17/personal_portfolio) — [Phones: narrower, shorter windows that scroll inside](https://github.com/arundhatisingh17/personal_portfolio/commit/9d6372f81dd3aeeb616e66f69137136bbfa64abe) · 1 day ago
 <!--END:activity-->
 
 ---
